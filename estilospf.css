@@ -1,0 +1,290 @@
+/* ==============================
+EL RINCÓN ROSA
+Hoja de estilos unificada
+============================== */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+/* Variables */
+
+:root{
+
+--rosaClaro:#FDEBF3;
+--rosaPastel:#FFD6E8;
+--rosaMedio:#F7A8C5;
+--rosaFuerte:#E75480;
+--blanco:#ffffff;
+--gris:#5F5F5F;
+--grisClaro:#F8F8F8;
+
+}
+
+/* General */
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:var(--rosaClaro);
+color:var(--gris);
+
+}
+
+h1,h2,h3,h4{
+
+font-family:'Playfair Display',serif;
+color:var(--rosaFuerte);
+
+}
+
+/* NAVBAR */
+
+.barra{
+
+background:rgba(255,255,255,.90);
+backdrop-filter:blur(10px);
+box-shadow:0 3px 15px rgba(231,84,128,.15);
+
+}
+
+.titulo-logo{
+
+color:var(--rosaFuerte);
+font-size:1.5rem;
+font-weight:bold;
+
+}
+
+.nav-link{
+
+color:var(--gris);
+font-weight:500;
+transition:.3s;
+
+}
+
+.nav-link:hover{
+
+color:var(--rosaFuerte);
+
+}
+
+/* HERO */
+
+.hero{
+
+background:linear-gradient(
+rgba(253,235,243,.85),
+rgba(255,214,232,.85)
+),
+url("../img/banner.jpg");
+
+background-size:cover;
+background-position:center;
+
+padding:140px 20px;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:4rem;
+
+}
+
+.hero p{
+
+font-size:1.3rem;
+
+margin:20px 0;
+
+}
+
+/* BOTONES */
+
+.boton-principal{
+
+background:var(--rosaFuerte);
+color:white;
+border:none;
+padding:12px 28px;
+border-radius:50px;
+transition:.3s;
+
+}
+
+.boton-principal:hover{
+
+background:#ff4f90;
+transform:translateY(-3px);
+
+box-shadow:0 10px 25px rgba(231,84,128,.4);
+
+}
+
+.boton-secundario{
+
+background:white;
+color:var(--rosaFuerte);
+border:2px solid var(--rosaFuerte);
+border-radius:40px;
+padding:10px 24px;
+
+}
+
+.boton-secundario:hover{
+
+background:var(--rosaFuerte);
+color:white;
+
+}
+
+/* CAROUSEL */
+
+.imagen-carousel{
+
+height:500px;
+object-fit:cover;
+
+}
+
+/* CARDS */
+
+.tarjeta{
+
+border:none;
+border-radius:20px;
+
+transition:.4s;
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.tarjeta:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 35px rgba(231,84,128,.25);
+
+}
+
+.icono{
+
+font-size:3rem;
+
+color:var(--rosaFuerte);
+
+margin-bottom:15px;
+
+}
+
+/* FRASE */
+
+.frase{
+
+background:var(--rosaPastel);
+
+padding:70px 20px;
+
+}
+
+.frase h2{
+
+color:var(--rosaFuerte);
+
+font-style:italic;
+
+}
+
+/* FOOTER */
+
+.footer{
+
+background:#F8BBD0;
+
+color:white;
+
+padding:40px;
+
+}
+
+.footer h4{
+
+color:white;
+
+}
+
+.redes{
+
+font-size:1.8rem;
+
+margin:10px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.redes:hover{
+
+transform:scale(1.2);
+
+}
+
+/* IMÁGENES */
+
+img{
+
+border-radius:20px;
+
+}
+
+/* SOMBRAS */
+
+.shadow{
+
+box-shadow:0 10px 25px rgba(0,0,0,.12)!important;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero{
+
+padding:90px 15px;
+
+}
+
+.hero h1{
+
+font-size:2.5rem;
+
+}
+
+.hero p{
+
+font-size:1rem;
+
+}
+
+.imagen-carousel{
+
+height:250px;
+
+}
+
+}
